@@ -6,7 +6,7 @@
     "serve": "vite",
     "build": "vite build",
     "lint": "eslint src tests",
-    "test": "node tests/rhythm.test.js && node tests/bongo-lifecycle.test.js && node tests/fruit.test.js && node tests/navigation.test.js && node tests/tetris.test.js && node tests/snake.test.js"
+    "test": "node tests/rhythm.test.js && node tests/bongo-lifecycle.test.js && node tests/fruit.test.js && node tests/navigation.test.js && node tests/tetris.test.js && node tests/snake.test.js && node tests/othello.test.js"
   },
   "dependencies": {
     "vue": "^3.5.44"
